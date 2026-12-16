@@ -9,10 +9,11 @@
 -- 先执行：
 --   xmake repo --add luiox-repo https://github.com/luiox/luiox-repo.git
 
+set_version("0.0.2")
 set_languages("cxx17")
 add_rules("mode.debug", "mode.release")
 
-add_requires("libca 0.0.16", {configs = {modules = "core"}})
+add_requires("libca 0.0.17", {configs = {modules = "core"}})
 
 option("with_tests")
     set_default(false)
